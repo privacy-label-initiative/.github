@@ -377,23 +377,23 @@ Comment欄に以下をコピペ：
 すべて完了したか確認してください：
 
 ```
-□ GitHub Organization作成完了
+✅ GitHub Organization作成完了
    → https://github.com/privacy-label-initiative
 
-□ manifestoリポジトリ作成完了
+✅ manifestoリポジトリ作成完了
    → https://github.com/privacy-label-initiative/manifesto
 
-□ 以下のファイルをアップロード完了:
+✅ 以下のファイルをアップロード完了:
    □ README.md
    □ MANIFESTO.md
    □ CALL_FOR_LEADERS.md
    □ CODE_OF_CONDUCT.md
 
-□ Issue #1（運営リーダー募集）作成完了
+✅ Issue #1（運営リーダー募集）作成完了
 
-□ Discussions有効化（推奨）
+✅ Discussions有効化（推奨）
 
-□ Organization Profile設定完了
+✅ Organization Profile設定完了
    □ Display name
    □ Description
    □ Location
@@ -408,6 +408,7 @@ GitHub Organizationの準備が完了しました！
 ### 今日中にやること
 
 1. **URLを確認**
+   ✅  
    ```
    Organization: https://github.com/privacy-label-initiative
    Repository: https://github.com/privacy-label-initiative/manifesto
@@ -415,11 +416,11 @@ GitHub Organizationの準備が完了しました！
    ```
 
 2. **Qiita記事を修正**
-   - 15.4節のURLを実際のGitHub URLに置き換え
+   ✅ 15.4節のURLを実際のGitHub URLに置き換え
 
 ### 明日やること
 
-1. **Qiita記事公開**
+1. ✅ **Qiita記事公開**
 2. **SNS拡散**
    - 作成したGitHubのリンクを含める
 
